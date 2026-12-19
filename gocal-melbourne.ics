@@ -30,7 +30,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:chingling-hatch-day-2026
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Chingling Hatch Day
 DESCRIPTION:Starts at 11:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /chingling-hatch-day-2026/
@@ -47,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Winter Holiday 2026
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /winter-holiday-2026/
@@ -64,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communitydayclassic2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[CD] Treecko Community Day Classic
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /january-communitydayclassic2027/
@@ -82,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] New Year's 2027
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /new-years-2027/
@@ -99,7 +99,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-marathon-warming-up-2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Winter Marathon: Warming Up
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /winter-marathon-warming-up-2027/
@@ -117,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[CD] Charcadet Community Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /january-communityday2027/
@@ -133,8 +133,26 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:gigantamax-inteleon-max-battle-day-makeup
+DTSTAMP:20261219T043630Z
+SUMMARY:[MB] [Makeup] Gigantamax Inteleon Max Battle Day
+DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
+ /gigantamax-inteleon-max-battle-day-makeup/
+URL:https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-01-17-gigantamax-inteleon-max-battle-day-makeup/gigantamax-intele
+ on-max-battle-day-makeup.jpg
+DTSTART;TZID=Australia/Melbourne:20270117T140000
+DTEND;TZID=Australia/Melbourne:20270117T170000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[MB] [Makeup] Gigantamax Inteleon Max Battle Day
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:max-battle-day-january-2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[MB] Max Battle Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /max-battle-day-january-2027/
@@ -151,13 +169,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gone-fishing-2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Gone Fishing
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /gone-fishing-2027/
 URL:https://leekduck.com/events/gone-fishing-2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-01-19-gone-fishing-2027/gone-fishing-2027.jpg
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270126
 BEGIN:VALARM
@@ -168,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[CD] February Community Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /february-communityday2027/
@@ -184,7 +202,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Minior Showers: Eta Aquariids 2027
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/events
  /minior-showers-eta-aquariids-2027/
@@ -201,7 +219,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Minior Showers: Southern Delta Aquariids 2027
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/events
  /minior-showers-southern-delta-aquariids-2027/
@@ -219,7 +237,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Minior Showers: Perseids 2027
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/events
  /minior-showers-perseids-2027/
